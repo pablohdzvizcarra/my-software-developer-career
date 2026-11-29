@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2607: Oak Programming Language
+
+Today I learned that Oak was the predecessor of the Java programming language. I didn’t know that, and when I learned that fact, I decided to learn a little of Oak by writing a basic HTTP server with a GET endpoint that returns the classic “ hello world” to the client. I liked the Oak code; it is clean and easy to write. Doing code for fun was good for me; some time ago, I was without doing that.
+
 ### Day 2606: Backups Roll Off
 
 Today I learned that a roll-off on storage systems is like a type of policy that determines in which situations a backup needs to be deleted for some events. Imagine that you are running out of physical hardware space, so you have a roll-off policy that in a situation in which the used capacity is greater than 98%, the hardware automatically removes the latest backup, to make room for a new one.  Another example can be a policy that deletes oldest backups after X days have passed. This word was new for me and looks like it is something old, used on mainframe environments.
