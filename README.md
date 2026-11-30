@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2608: University 
+
+Today I completed my last university homework of the first block of activities to deliver. For the moment I am studying English I on the university, I know English is not coding but it is required (classic university). I want to begin to study the core computer science subjects on the University. Also I study for a few time about Snapshots, Tracks, point-in-time copies, Copy-on-write, Write operations, etc. I study how storage systems save information on disk on this units called Tracks, these storage unit are platform independent, easy to manage, and can be backup like doing snapshots.   
+
 ### Day 2607: Oak Programming Language
 
 Today I learned that Oak was the predecessor of the Java programming language. I didn’t know that, and when I learned that fact, I decided to learn a little of Oak by writing a basic HTTP server with a GET endpoint that returns the classic “ hello world” to the client. I liked the Oak code; it is clean and easy to write. Doing code for fun was good for me; some time ago, I was without doing that.
