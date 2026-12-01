@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2609: Saving Data on Memory
+
+Today I created Java code that needs to execute a method every hour. The problem was the method runs within a Thread main method and that thread is executed every 5 minutes, so in my first design I added my new method to the 5 minutes execution Thread. I thought of 3 designs to solve this issue: 1. Spawn a new thread that runs every 1 hour, but the problem was my Scheduled 5 minutes thread has an internal Cache (Map) and I need access to the cache on the new thread, that is not a problem because I used a `ConcurrentHashMap` but I don't like to spawn a new thread. 2. Use a variable as a counter, so when the counter = 12 (5*12=60 min) the method is executed. 3. Maintain in a variable how many seconds the method is waiting and when `waitTime > 60` executes the method. At the end I chose the counter design because it is clean and easy to implement/maintain. Multithreading code is amazing, but when you have a bug it is a nightmare to debug.  
+
 ### Day 2608: University 
 
 Today I completed my last university homework of the first block of activities to deliver. For the moment I am studying English I on the university, I know English is not coding but it is required (classic university). I want to begin to study the core computer science subjects on the University. Also I study for a few time about Snapshots, Tracks, point-in-time copies, Copy-on-write, Write operations, etc. I study how storage systems save information on disk on this units called Tracks, these storage unit are platform independent, easy to manage, and can be backup like doing snapshots.   
