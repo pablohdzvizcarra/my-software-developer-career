@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2610: poke
+
+Today I was learning that a poke is the act of directly modifying a memory location in a running program. In the old BASIC days ( 1970-1980), developers could have access to the program memory and could do modifications with the POKE commands, so developers directly could modify a RAM memory address. Really, when I learned this concept, I was amazed because it is very interesting. I created a C application with an allowDelete flag, that just prints in the console ALLOW when the flag is enabled. I executed the C application in a terminal, and in another terminal, I used the `lldb` debugger to be able to modify the C application memory in real time. I used the `memory write` and `expr` lldb instructions to set up the allowDelete value to 1, and it works. I don't need to restart my application; I just see that it works. That was a great moment; learning a little about Operating systems was amazing for me.
+
 ### Day 2609: Saving Data on Memory
 
 Today I created Java code that needs to execute a method every hour. The problem was the method runs within a Thread main method and that thread is executed every 5 minutes, so in my first design I added my new method to the 5 minutes execution Thread. I thought of 3 designs to solve this issue: 1. Spawn a new thread that runs every 1 hour, but the problem was my Scheduled 5 minutes thread has an internal Cache (Map) and I need access to the cache on the new thread, that is not a problem because I used a `ConcurrentHashMap` but I don't like to spawn a new thread. 2. Use a variable as a counter, so when the counter = 12 (5*12=60 min) the method is executed. 3. Maintain in a variable how many seconds the method is waiting and when `waitTime > 60` executes the method. At the end I chose the counter design because it is clean and easy to implement/maintain. Multithreading code is amazing, but when you have a bug it is a nightmare to debug.  
