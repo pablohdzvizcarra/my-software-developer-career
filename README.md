@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2611: Staff Engineer
+
+Today I think about what a Staff Engineer does in a technology company. I faced a strange situation today, and I stopped for a moment to reflect on whether the job that I am doing right now is guiding me in my plan to be a Staff Engineer. I believe that it is; my current job is giving me opportunities to take ownership of my work and start to see outside of my current team. I need to take it easy and reflect for a moment about how I will need to take my next step. 
+
 ### Day 2610: poke
 
 Today I was learning that a poke is the act of directly modifying a memory location in a running program. In the old BASIC days ( 1970-1980), developers could have access to the program memory and could do modifications with the POKE commands, so developers directly could modify a RAM memory address. Really, when I learned this concept, I was amazed because it is very interesting. I created a C application with an allowDelete flag, that just prints in the console ALLOW when the flag is enabled. I executed the C application in a terminal, and in another terminal, I used the `lldb` debugger to be able to modify the C application memory in real time. I used the `memory write` and `expr` lldb instructions to set up the allowDelete value to 1, and it works. I don't need to restart my application; I just see that it works. That was a great moment; learning a little about Operating systems was amazing for me.
