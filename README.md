@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2612-13: Distributed Systems Topology
+
+These days I haven been studying about the topology of a distributed system that replicates data between multiple nodes, and have Logical Corruption Protection as a feature. Replicating data to multiples nodes is one of the main works in a distributed system, this is one of the most common challenge, data replication, how to ensure that Node B, have the same state than Node A. There are multiple algorithms used to solve this issue, like distributed consensus algorithms ( Paxos and Raft) and state machine replication. I like to continue studying these replication techniques when managing a distributed system that is composed by multiples Nodes.
+
 ### Day 2611: Staff Engineer
 
 Today I think about what a Staff Engineer does in a technology company. I faced a strange situation today, and I stopped for a moment to reflect on whether the job that I am doing right now is guiding me in my plan to be a Staff Engineer. I believe that it is; my current job is giving me opportunities to take ownership of my work and start to see outside of my current team. I need to take it easy and reflect for a moment about how I will need to take my next step. 

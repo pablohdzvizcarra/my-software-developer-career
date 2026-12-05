@@ -557,3 +557,5 @@ Keepalive
 PDFs
 Journaling
 lmm
+allowDelete
+lldb
