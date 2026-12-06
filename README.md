@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2614-15: Locks & Metaprogramming
+
+Yesterday I was studying about deadlocks on code. I started with coding some C code examples that face most of the common deadlocks that we can find in a codebase or discover when debugging a code error: Forgotten lock, Self-deadlock, Two-thread deadlock. `Forgotten lock` is one of the most common, when you acquire a lock and, because your code crashes or behaves in a different way, never release the lock. `Self-deadlock` is then the code lock itself, maybe you acquire two locks, and the last lock depends on the one. `Two-thread deadlock` is when multiple threads acquire a lock, and it is never released. I also studied about Metaprogramming in Groovy, doing some code exercises and understanding the main difference between Inheritance and Metaprogramming, that look similar but are used in different situations.
+
 ### Day 2612-13: Distributed Systems Topology
 
 These days I haven been studying about the topology of a distributed system that replicates data between multiple nodes, and have Logical Corruption Protection as a feature. Replicating data to multiples nodes is one of the main works in a distributed system, this is one of the most common challenge, data replication, how to ensure that Node B, have the same state than Node A. There are multiple algorithms used to solve this issue, like distributed consensus algorithms ( Paxos and Raft) and state machine replication. I like to continue studying these replication techniques when managing a distributed system that is composed by multiples Nodes.
