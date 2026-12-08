@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2616: Features Flags
+
+Today I was learning how, when you want to know which value a resource has in your running application, you can create some tools to be able to inspect your current application state by a hidden interface. This pattern is interesting because imagine that you want to see the current state of a specific object in memory, so you can generate a hidden private interface that you can use with an internal tool to get the object state; in this way, you can debug easily the state of the object. When running applications in production, this type of tool is useful to debug and understand a bug better.
+
 ### Day 2614-15: Locks & Metaprogramming
 
 Yesterday I was studying about deadlocks on code. I started with coding some C code examples that face most of the common deadlocks that we can find in a codebase or discover when debugging a code error: Forgotten lock, Self-deadlock, Two-thread deadlock. `Forgotten lock` is one of the most common, when you acquire a lock and, because your code crashes or behaves in a different way, never release the lock. `Self-deadlock` is then the code lock itself, maybe you acquire two locks, and the last lock depends on the one. `Two-thread deadlock` is when multiple threads acquire a lock, and it is never released. I also studied about Metaprogramming in Groovy, doing some code exercises and understanding the main difference between Inheritance and Metaprogramming, that look similar but are used in different situations.
