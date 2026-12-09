@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2617: Java Class BufferedInputStream
+
+Today I studied the Java class BufferedInputStream. BufferedInputStream decorates any InputStream. When its internal buffer (default 8192 bytes) is empty, it reads up to that many bytes from the wrapped stream in one call. It then serves read() calls from memory until the buffer is exhausted. Large bulk reads may bypass the buffer. It also supports mark/reset by keeping the bytes since the mark. The BufferedInputStream class it is very efficient when reaidng bytes from an InputStream, because for example if you want to read 80000 bytes, the Java code only do 10 syscalls to read the bytes using the 8192 default value for the buffer size. I did this experiment, and reading one byte with an InputStream, requires to do the same syscalls like the file size, for example a 65555 bytes files, requires 65555 syscalls to read all the data with InputStream.
+
 ### Day 2616: Features Flags
 
 Today I was learning how, when you want to know which value a resource has in your running application, you can create some tools to be able to inspect your current application state by a hidden interface. This pattern is interesting because imagine that you want to see the current state of a specific object in memory, so you can generate a hidden private interface that you can use with an internal tool to get the object state; in this way, you can debug easily the state of the object. When running applications in production, this type of tool is useful to debug and understand a bug better.
