@@ -559,3 +559,4 @@ Journaling
 lmm
 allowDelete
 lldb
+BufferedInputStream
