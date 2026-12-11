@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2619: Heap Dumps
+
+Today I was learning and practicing how to analyze a Java heap dump with the Eclipse Memory Analyzer (MAT) tool. I learned that when you generate a heap dump of a running Java application, with the MAP tool you can see the current application state, and also it is amazing that you can debug the state of the Objects in memory; for example, if you want to see the value of a Field within an Object, with MAP tool you can do it. One of the main problems is that because there are a lot of different JVMs, like Semeru, Correto, Temurin, etc., it could be complicated for the MAT tool to analyze all the heap dump formats; this is one limitation.
+
 ### Day 2618: Encryption
 
 Today I was watching a YouTube video about vulnerabilities found in Encryption algorithms used in Software Engineering. I needed to do a refresh on Encryption stuff because I could not remember much context. I remember that Encryption is just the process of transforming plain text data like `Hello World` into unreliable data called cipher text. The idea is this cipher text can be shared securely and only allowed components can read the data. In cryptography, there are two main categories: `Symmetric Encryption` and `Asymmetric Encryption`. In Symmetric encryption, the same secret key is used to encrypt and decrypt the data; this type of encryption is fast and suitable for files, messages, databases, and network traffic. Asymmetric Encryption is related to public key / private key. In this type of encryption, the public key can be distributed to multiple clients to Encrypt the data before sending it to the server, and the server uses the Private key to read the data. This stuff is interesting but also very complicated to understand. 
