@@ -8,7 +8,7 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ### Day 2621: Reflecting + Reading
 
-Today I spend just some time reflecting about my next learning move after complete the IBM Storage DS8000 Safeguarded Copy IBM Redbook. I have the pink to continue studying the IBMDS8000 storage system by reading technical books, writing code and writing technical articles for the knowledge learned. Also I read some articles for the [Paul Graham website](https://www.paulgraham.com/articles.html) website. Really If you want to have a good lecture, pick some article and just read it, you will learn important stuff for one of the best programmers.
+Today I spend just some time reflecting about my next learning move after complete the IBM Storage DS8000 Safeguarded Copy IBM Redbook. I have the pink to continue studying the IBM DS8000 storage system by reading technical books, writing code and writing technical articles for the knowledge learned. Also I read some articles for the [Paul Graham website](https://www.paulgraham.com/articles.html) website. Really If you want to have a good lecture, pick some article and just read it, you will learn important stuff for one of the best programmers.
 
 ### Day 2620: Java Performance Analysis
 
@@ -16,7 +16,7 @@ Today I continue studying how to analyze a Java heap dump with the Eclipse MAT t
 
 ### Day 2619: Heap Dumps
 
-Today I was learning and practicing how to analyze a Java heap dump with the Eclipse Memory Analyzer (MAT) tool. I learned that when you generate a heap dump of a running Java application, with the MAP tool you can see the current application state, and also it is amazing that you can debug the state of the Objects in memory; for example, if you want to see the value of a Field within an Object, with MAP tool you can do it. One of the main problems is that because there are a lot of different JVMs, like Semeru, Correto, Temurin, etc., it could be complicated for the MAT tool to analyze all the heap dump formats; this is one limitation.
+Today I was learning and practicing how to analyze a Java heap dump with the Eclipse Memory Analyzer (MAT) tool. I learned that when you generate a heap dump of a running Java application, with the MAP tool you can see the current application state, and also it is amazing that you can debug the state of the Objects in memory; for example, if you want to see the value of a Field within an Object, with MAP tool you can do it. One of the main problems is that because there are a lot of different JVM, like Semeru, Correto, Temurin, etc., it could be complicated for the MAT tool to analyze all the heap dump formats; this is one limitation.
 
 ### Day 2618: Encryption
 
