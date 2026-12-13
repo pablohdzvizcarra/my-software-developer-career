@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2621: Reflecting + Reading
+
+Today I spend just some time reflecting about my next learning move after complete the IBM Storage DS8000 Safeguarded Copy IBM Redbook. I have the pink to continue studying the IBMDS8000 storage system by reading technical books, writing code and writing technical articles for the knowledge learned. Also I read some articles for the [Paul Graham website](https://www.paulgraham.com/articles.html) website. Really If you want to have a good lecture, pick some article and just read it, you will learn important stuff for one of the best programmers.
+
 ### Day 2620: Java Performance Analysis
 
 Today I continue studying how to analyze a Java heap dump with the Eclipse MAT tool. I was practicing doing some queries with OQL (Object Query Language) to find how an object maintains a reference to another object, and also I learned a very important concept on a Java heap dump: the Retained Heap. This property tells us, for example, that my object X has retained X heap memory, and if I garbage collect the object, I will free the retained memory. This concept is very interesting because you can identify memory leaks. I want to continue learning more about how to analyze heap dumps and Java performance.
