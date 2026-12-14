@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2622: Building MCP Tools
+
+Today I continue working on my MCP server that can connect to an SSH server and perform some actions. I created a new MCP to execute read-only commands on the server. Also, I created code logic to read server credentials from a JSON file. The problem is I want to manage multiple servers with the MCP, and having a JSON file for the servers’ credentials was a very good way to store them. I know that maybe another tool exists for this purpose like credential management services, but I want simplicity this time, just a file storage on your PC.
+
 ### Day 2621: Reflecting + Reading
 
 Today I spend just some time reflecting about my next learning move after complete the IBM Storage DS8000 Safeguarded Copy IBM Redbook. I have the pink to continue studying the IBM DS8000 storage system by reading technical books, writing code and writing technical articles for the knowledge learned. Also I read some articles for the [Paul Graham website](https://www.paulgraham.com/articles.html) website. Really If you want to have a good lecture, pick some article and just read it, you will learn important stuff for one of the best programmers.
