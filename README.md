@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2623: Application Security
+
+Today I was learning good practices to write secure code. How many times do you see the following pattern in code: `String password = "";`? I saw this code patter since I begin on this profession. The problem is in the todays world with AIs finding bugs in any place, this pattern is not secure, why because when you create an `String` object you are saving in host memory a copy of the user password, so any person that can generate a dump of your application of the OS system memory, can see the password if he knows how to do. Really I never pay attention to this stuff in the past. Application Security is more important in the today's AI world.
+
 ### Day 2622: Building MCP Tools
 
 Today I continue working on my MCP server that can connect to an SSH server and perform some actions. I created a new MCP to execute read-only commands on the server. Also, I created code logic to read server credentials from a JSON file. The problem is I want to manage multiple servers with the MCP, and having a JSON file for the servers’ credentials was a very good way to store them. I know that maybe another tool exists for this purpose like credential management services, but I want simplicity this time, just a file storage on your PC.
