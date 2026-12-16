@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2624: Agnostic Code
+
+Today I see in practice agnostic code benefits. I was debugging some code that manages user authentication policies; on the application, for example, you can have N number of Policies like a Password or token authentication policy, so you want to offer clients endpoints so they can authenticate with these policies, or maybe you want to offer a client library like a JAR and the client uses them. The good news with having agnostic code is that you don't need to worry about the Policy type; you only need user credentials for authentication, no matter the type of user credentials. So rather than having N number of Policy objects, you can only have a generic object to manage the user credentials. The good news is that if you need to do a code change, at the end you only need to modify the code one time.  
+
 ### Day 2623: Application Security
 
 Today I was learning good practices to write secure code. How many times do you see the following pattern in code: `String password = "";`? I saw this code patter since I begin on this profession. The problem is in the todays world with AIs finding bugs in any place, this pattern is not secure, why because when you create an `String` object you are saving in host memory a copy of the user password, so any person that can generate a dump of your application of the OS system memory, can see the password if he knows how to do. Really I never pay attention to this stuff in the past. Application Security is more important in the today's AI world.
