@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2625: Java Serialization Framework
+
+Today I have been studying how the Java Serialization framework works. I did some exercises to study the Java serialization process and how the `readObject` and `writeObject` class methods work in a class that implements `Serializable`. The `readObject` method can be used to modify the logic when the object is Serialized from a byte stream into a Java object. The `writeObject` is the opposite of the ` readObject and is used to Deserialize the Java object state into an array of bytes. There is no need to write this method in the Java class, but it is a good practice if you want to maintain backward compatibility for different versions of the Java class. With these two methods, you can achieve that. I want to continue studying these topics more because I will need to understand the concepts and how Java serialization works better.  
+
 ### Day 2624: Agnostic Code
 
 Today I see in practice agnostic code benefits. I was debugging some code that manages user authentication policies; on the application, for example, you can have N number of Policies like a Password or token authentication policy, so you want to offer clients endpoints so they can authenticate with these policies, or maybe you want to offer a client library like a JAR and the client uses them. The good news with having agnostic code is that you don't need to worry about the Policy type; you only need user credentials for authentication, no matter the type of user credentials. So rather than having N number of Policy objects, you can only have a generic object to manage the user credentials. The good news is that if you need to do a code change, at the end you only need to modify the code one time.  
