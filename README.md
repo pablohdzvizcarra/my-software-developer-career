@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2626: Debugging a Memory Dump
+
+Today I have been studying how to debug and analyze a memory dump to find text patterns like text within a String with Eclipse MAT. The Eclipse Memory Analyzer tool, is designed to analyze Java heap dumps when debugging complex Java issues where you want to know for example the current state of an object or when you are debugging a possible memory leak problem. Also I learned two important concepts in the Java world `Incoming References` and `Outgoing References`. The Outgoing reference tool is used to review the current object state, for example which other field and their content an object has. Incoming reference is used to know with other objects maintains a reference to the analyzed object. I want to continue learning more about these interesting topics.
+
 ### Day 2625: Java Serialization Framework
 
 Today I have been studying how the Java Serialization framework works. I did some exercises to study the Java serialization process and how the `readObject` and `writeObject` class methods work in a class that implements `Serializable`. The `readObject` method can be used to modify the logic when the object is Serialized from a byte stream into a Java object. The `writeObject` is the opposite of the ` readObject and is used to Deserialize the Java object state into an array of bytes. There is no need to write this method in the Java class, but it is a good practice if you want to maintain backward compatibility for different versions of the Java class. With these two methods, you can achieve that. I want to continue studying these topics more because I will need to understand the concepts and how Java serialization works better.  
