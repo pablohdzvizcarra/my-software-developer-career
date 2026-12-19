@@ -6,6 +6,10 @@ This repository stands as a testament to that vision, a chronicle of my growth i
 
 ## Programming Changes My Life
 
+### Day 2627: jcmd Java Tool
+
+Today I was learning how the Java jcmd tool works to create different types of memory dumps for a running Java application. I am figuring out how to analyze a Java heap dump, such as finding possible memory leaks and thread locks. The jcmd tool can be used to take a snapshot of the current process memory to see how many Java objects exist at the moment the dump is generated. I executed multiple OQL queries to find specific objects in memory, analyze their state, and do some detective work on why an error occurred and why a particular object ended up in that state.
+
 ### Day 2626: Debugging a Memory Dump
 
 Today I have been studying how to debug and analyze a memory dump to find text patterns like text within a String with Eclipse MAT. The Eclipse Memory Analyzer tool, is designed to analyze Java heap dumps when debugging complex Java issues where you want to know for example the current state of an object or when you are debugging a possible memory leak problem. Also I learned two important concepts in the Java world `Incoming References` and `Outgoing References`. The Outgoing reference tool is used to review the current object state, for example which other field and their content an object has. Incoming reference is used to know with other objects maintains a reference to the analyzed object. I want to continue learning more about these interesting topics.
